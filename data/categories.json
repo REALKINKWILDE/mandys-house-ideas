@@ -1,0 +1,53 @@
+{
+  "site": {
+    "name": "Mandy's House Ideas",
+    "short_name": "MH Ideas",
+    "main_site": "https://mandys.house",
+    "origin": "https://ideas.mandys.house",
+    "tagline": "Photos, motion and set ideas for the room behind the camera.",
+    "description": "An 18+ visual library of photos and videos for stream themes, sets and moods, maintained by Mandy's House."
+  },
+  "tree": [
+    {
+      "slug": "non-nude",
+      "name": "Non-nude",
+      "description": "Clothed, teasing and studio sets. Nothing explicit in this branch; just strong images and ideas you can build a room around.",
+      "children": [
+        {
+          "slug": "studio",
+          "name": "Studio",
+          "description": "Portraits, set ideas and details from the room. The working shelf: colour, light, texture and motion.",
+          "children": [
+            {
+              "slug": "photos",
+              "name": "Photos",
+              "description": "Colour, portrait and detail stills. Use them as prompts for a set, an outfit or the pace of a stream."
+            },
+            {
+              "slug": "motion",
+              "name": "Motion",
+              "description": "Short video studies from the same room. Loops and motion references for intros, transitions or ambient displays."
+            }
+          ]
+        },
+        {
+          "slug": "yoga",
+          "name": "Yoga",
+          "description": "Photos of yoga: stretch, balance and floor work. The first sets are being prepared for this branch."
+        },
+        {
+          "slug": "erotic",
+          "name": "Erotic",
+          "description": "Clothed, close to the line and all about suggestion: fabric, tension and what is left to the imagination.",
+          "children": [
+            {
+              "slug": "clothed-no-bra",
+              "name": "Clothed, no bra",
+              "description": "Clothed, no bra, erect nipples poking the fabric. Teasing sets where the outfit does the talking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
